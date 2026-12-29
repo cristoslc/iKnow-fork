@@ -1,5 +1,7 @@
 # AGENTS.md
 
+This file is this project's agent charter, the per-project twin of the global agents constitution; the two-layer naming is ruled 2026-12-29 (`dl-20261229T155736-2563`) and defined in `~/.agents/agents-md-detail/new-project-scaffolding.md`.
+
 `iKnow` is a local, read-only viewer for the macOS personal knowledge graph. This checkout is a fork of [8rank/iKnow](https://github.com/8rank/iKnow); agents never push there, and upstream only ever receives a reviewed branch.
 
 ## Branches
